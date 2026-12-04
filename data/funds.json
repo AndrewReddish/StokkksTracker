@@ -20,7 +20,7 @@
    "region": "us",
    "source": "nasdaq + stockanalysis",
    "regionSource": null,
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "ASML": {
    "kind": "stock",
@@ -34,7 +34,7 @@
    "region": "developed",
    "source": "nasdaq + stockanalysis",
    "regionSource": null,
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "AVUV": {
    "kind": "etf",
@@ -190,7 +190,7 @@
    "assetClass": "equity",
    "expenseRatio": 0.25,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "BND": {
    "kind": "etf",
@@ -336,7 +336,7 @@
    "assetClass": "bond",
    "expenseRatio": 0.03,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "DUOL": {
    "kind": "stock",
@@ -350,7 +350,7 @@
    "region": "us",
    "source": "nasdaq + stockanalysis",
    "regionSource": null,
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "FICO": {
    "kind": "stock",
@@ -364,7 +364,7 @@
    "region": "us",
    "source": "nasdaq + stockanalysis",
    "regionSource": null,
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "GOOG": {
    "kind": "stock",
@@ -378,7 +378,7 @@
    "region": "us",
    "source": "nasdaq + stockanalysis",
    "regionSource": null,
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "IWM": {
    "kind": "etf",
@@ -393,37 +393,27 @@
     {
      "symbol": "FROG",
      "name": "JFrog Ltd.",
-     "weight": 0.0042
-    },
-    {
-     "symbol": "HZN",
-     "name": "Bright Horizon Energy Corporation",
-     "weight": 0.0039
+     "weight": 0.0043
     },
     {
      "symbol": "BTSG",
      "name": "BrightSpring Health Services, Inc.",
+     "weight": 0.0039
+    },
+    {
+     "symbol": "HZN",
+     "name": "Bright Horizon Energy Corporation",
      "weight": 0.0038
     },
     {
      "symbol": "KYMR",
      "name": "Kymera Therapeutics, Inc.",
-     "weight": 0.0037
+     "weight": 0.0038
     },
     {
      "symbol": "TGTX",
      "name": "TG Therapeutics, Inc.",
-     "weight": 0.0034
-    },
-    {
-     "symbol": "VSAT",
-     "name": "Viasat, Inc.",
-     "weight": 0.0034
-    },
-    {
-     "symbol": "RIG",
-     "name": "Transocean Ltd.",
-     "weight": 0.0034
+     "weight": 0.0035
     },
     {
      "symbol": "PRAX",
@@ -433,11 +423,16 @@
     {
      "symbol": "MOG.A",
      "name": "Moog Inc.",
-     "weight": 0.0033
+     "weight": 0.0034
     },
     {
-     "symbol": "UMBF",
-     "name": "UMB Financial Corporation",
+     "symbol": "RIG",
+     "name": "Transocean Ltd.",
+     "weight": 0.0032
+    },
+    {
+     "symbol": "VSAT",
+     "name": "Viasat, Inc.",
      "weight": 0.0032
     },
     {
@@ -446,8 +441,18 @@
      "weight": 0.0032
     },
     {
+     "symbol": "UMBF",
+     "name": "UMB Financial Corporation",
+     "weight": 0.0032
+    },
+    {
      "symbol": "EAT",
      "name": "Brinker International, Inc.",
+     "weight": 0.0032
+    },
+    {
+     "symbol": "KRYS",
+     "name": "Krystal Biotech, Inc.",
      "weight": 0.0031
     },
     {
@@ -456,33 +461,23 @@
      "weight": 0.0031
     },
     {
-     "symbol": "KRYS",
-     "name": "Krystal Biotech, Inc.",
-     "weight": 0.0031
+     "symbol": "PTGX",
+     "name": "Protagonist Therapeutics, Inc.",
+     "weight": 0.003
     },
     {
      "symbol": "JXN",
      "name": "Jackson Financial Inc.",
-     "weight": 0.0031
-    },
-    {
-     "symbol": "ANF",
-     "name": "Abercrombie & Fitch Co.",
-     "weight": 0.0029
+     "weight": 0.003
     },
     {
      "symbol": "ALKS",
      "name": "Alkermes plc",
-     "weight": 0.0029
+     "weight": 0.003
     },
     {
-     "symbol": "PTGX",
-     "name": "Protagonist Therapeutics, Inc.",
-     "weight": 0.0029
-    },
-    {
-     "symbol": "ONB",
-     "name": "Old National Bancorp",
+     "symbol": "CYTK",
+     "name": "Cytokinetics, Incorporated",
      "weight": 0.0029
     },
     {
@@ -491,8 +486,18 @@
      "weight": 0.0029
     },
     {
-     "symbol": "CYTK",
-     "name": "Cytokinetics, Incorporated",
+     "symbol": "ANF",
+     "name": "Abercrombie & Fitch Co.",
+     "weight": 0.0028
+    },
+    {
+     "symbol": "HQY",
+     "name": "HealthEquity, Inc.",
+     "weight": 0.0028
+    },
+    {
+     "symbol": "ONB",
+     "name": "Old National Bancorp",
      "weight": 0.0028
     },
     {
@@ -503,39 +508,34 @@
     {
      "symbol": "SYRE",
      "name": "Spyre Therapeutics, Inc.",
-     "weight": 0.0027
-    },
-    {
-     "symbol": "HQY",
-     "name": "HealthEquity, Inc.",
-     "weight": 0.0027
+     "weight": 0.0028
     }
    ],
    "holdingsCount": 25,
-   "holdingsWeight": 0.082,
-   "storedWeight": 0.082,
+   "holdingsWeight": 0.0823,
+   "storedWeight": 0.0823,
    "sectors": {
-    "healthcare": 0.0339,
-    "technology": 0.0071,
-    "utilities": 0.0039,
-    "consumer_discretionary": 0.0121,
-    "energy": 0.0034,
-    "financials": 0.0092,
-    "real_estate": 0.0063
+    "healthcare": 0.0346,
+    "technology": 0.0072,
+    "utilities": 0.0038,
+    "energy": 0.0032,
+    "consumer_discretionary": 0.012,
+    "real_estate": 0.0063,
+    "financials": 0.009
    },
-   "sectorCoverage": 0.0759,
+   "sectorCoverage": 0.0761,
    "regions": {
-    "us": 0.0724,
-    "developed": 0.0063
+    "us": 0.0727,
+    "developed": 0.0062
    },
-   "regionCoverage": 0.0787,
+   "regionCoverage": 0.0789,
    "sectorSource": "holdings' Nasdaq / stockanalysis profiles",
    "regionSource": "holdings' SEC addresses / listing exchanges",
    "assetClassName": "Equity",
    "assetClass": "equity",
    "expenseRatio": 0.19,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "JNJ": {
    "kind": "stock",
@@ -549,7 +549,7 @@
    "region": "us",
    "source": "nasdaq + stockanalysis",
    "regionSource": null,
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "MMM": {
    "kind": "stock",
@@ -563,7 +563,7 @@
    "region": "us",
    "source": "nasdaq + stockanalysis",
    "regionSource": null,
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "MSFT": {
    "kind": "stock",
@@ -577,7 +577,7 @@
    "region": "us",
    "source": "nasdaq + stockanalysis",
    "regionSource": null,
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "MU": {
    "kind": "stock",
@@ -591,7 +591,7 @@
    "region": "us",
    "source": "nasdaq + stockanalysis",
    "regionSource": null,
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "NDAQ": {
    "kind": "stock",
@@ -605,7 +605,7 @@
    "region": "us",
    "source": "nasdaq + stockanalysis",
    "regionSource": null,
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "NVDA": {
    "kind": "stock",
@@ -619,7 +619,7 @@
    "region": "us",
    "source": "nasdaq + stockanalysis",
    "regionSource": null,
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "NVO": {
    "kind": "stock",
@@ -633,7 +633,7 @@
    "region": "developed",
    "source": "nasdaq + stockanalysis",
    "regionSource": null,
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "O": {
    "kind": "stock",
@@ -647,7 +647,7 @@
    "region": "us",
    "source": "nasdaq + stockanalysis",
    "regionSource": null,
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "QQQ": {
    "kind": "etf",
@@ -1201,7 +1201,7 @@
    "assetClass": "equity",
    "expenseRatio": 0.18,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "SCHD": {
    "kind": "etf",
@@ -1359,7 +1359,7 @@
    "assetClass": "equity",
    "expenseRatio": 0.06,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "SGOV": {
    "kind": "etf",
@@ -1384,7 +1384,7 @@
     {
      "symbol": "B.0 01.12.27",
      "name": "TREASURY BILL - 0.0 2027-01-12",
-     "weight": 0.068
+     "weight": 0.0681
     },
     {
      "symbol": "WIB.0 01.05.27",
@@ -1429,7 +1429,7 @@
     {
      "symbol": "B.0 12.31.26",
      "name": "TREASURY BILL - 0.0 2026-12-31",
-     "weight": 0.0429
+     "weight": 0.043
     },
     {
      "symbol": "B.0 01.14.27",
@@ -1474,7 +1474,7 @@
     {
      "symbol": "n/a",
      "name": "BLK CSH FND TREASURY SL AGENCY",
-     "weight": 0.0056
+     "weight": 0.0052
     },
     {
      "symbol": "B.0 01.26.27",
@@ -1483,8 +1483,8 @@
     }
    ],
    "holdingsCount": 23,
-   "holdingsWeight": 1.0339,
-   "storedWeight": 1.0339,
+   "holdingsWeight": 1.0337,
+   "storedWeight": 1.0337,
    "sectors": {},
    "sectorCoverage": 0.0,
    "regions": {},
@@ -1495,7 +1495,7 @@
    "assetClass": "bond",
    "expenseRatio": 0.09,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "SPY": {
    "kind": "etf",
@@ -4052,7 +4052,7 @@
    "assetClass": "equity",
    "expenseRatio": 0.09,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "TSM": {
    "kind": "stock",
@@ -4066,7 +4066,7 @@
    "region": "emerging",
    "source": "nasdaq + stockanalysis",
    "regionSource": null,
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "V": {
    "kind": "stock",
@@ -4080,7 +4080,7 @@
    "region": "us",
    "source": "nasdaq + stockanalysis",
    "regionSource": null,
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "VNQ": {
    "kind": "etf",
@@ -4231,7 +4231,7 @@
    "assetClass": "equity",
    "expenseRatio": 0.13,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "VOO": {
    "kind": "etf",
@@ -4387,7 +4387,7 @@
    "assetClass": "equity",
    "expenseRatio": 0.03,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "VXUS": {
    "kind": "etf",
@@ -4546,7 +4546,7 @@
    "assetClass": "equity",
    "expenseRatio": 0.05,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "XBI": {
    "kind": "etf",
@@ -5398,7 +5398,7 @@
    "assetClass": "equity",
    "expenseRatio": 0.35,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   },
   "XLP": {
    "kind": "etf",
@@ -5605,33 +5605,33 @@
    "assetClass": "equity",
    "expenseRatio": 0.08,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-03"
+   "asOf": "2026-12-04"
   }
  },
  "status": {
   "AMZN": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "nasdaq"
    ],
    "errors": [],
    "source": "nasdaq + stockanalysis",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "ASML": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "nasdaq"
    ],
    "errors": [],
    "source": "nasdaq + stockanalysis",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "AVUV": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "sec-nport",
     "stockanalysis"
@@ -5640,11 +5640,11 @@
     "sec-nport: HTTPError: HTTP Error 403: Forbidden"
    ],
    "source": "stockanalysis (top holdings only)",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "BND": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "vanguard",
     "sec-nport",
@@ -5655,41 +5655,41 @@
     "sec-nport: HTTPError: HTTP Error 403: Forbidden"
    ],
    "source": "stockanalysis (top holdings only)",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "DUOL": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "nasdaq"
    ],
    "errors": [],
    "source": "nasdaq + stockanalysis",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "FICO": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "nasdaq"
    ],
    "errors": [],
    "source": "nasdaq + stockanalysis",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "GOOG": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "nasdaq"
    ],
    "errors": [],
    "source": "nasdaq + stockanalysis",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "IWM": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "ishares",
     "sec-nport",
@@ -5700,101 +5700,101 @@
     "sec-nport: HTTPError: HTTP Error 403: Forbidden"
    ],
    "source": "stockanalysis (top holdings only)",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "JNJ": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "nasdaq"
    ],
    "errors": [],
    "source": "nasdaq + stockanalysis",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "MMM": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "nasdaq"
    ],
    "errors": [],
    "source": "nasdaq + stockanalysis",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "MSFT": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "nasdaq"
    ],
    "errors": [],
    "source": "nasdaq + stockanalysis",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "MU": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "nasdaq"
    ],
    "errors": [],
    "source": "nasdaq + stockanalysis",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "NDAQ": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "nasdaq"
    ],
    "errors": [],
    "source": "nasdaq + stockanalysis",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "NVDA": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "nasdaq"
    ],
    "errors": [],
    "source": "nasdaq + stockanalysis",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "NVO": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "nasdaq"
    ],
    "errors": [],
    "source": "nasdaq + stockanalysis",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "O": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "nasdaq"
    ],
    "errors": [],
    "source": "nasdaq + stockanalysis",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "QQQ": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "invesco"
    ],
    "errors": [],
    "source": "invesco",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "SCHD": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "schwab",
     "sec-nport",
@@ -5805,11 +5805,11 @@
     "sec-nport: HTTPError: HTTP Error 403: Forbidden"
    ],
    "source": "stockanalysis (top holdings only)",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "SGOV": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "ishares",
     "sec-nport",
@@ -5820,41 +5820,41 @@
     "sec-nport: HTTPError: HTTP Error 403: Forbidden"
    ],
    "source": "stockanalysis (top holdings only)",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "SPY": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "ssga"
    ],
    "errors": [],
    "source": "ssga",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "TSM": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "nasdaq"
    ],
    "errors": [],
    "source": "nasdaq + stockanalysis",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "V": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "nasdaq"
    ],
    "errors": [],
    "source": "nasdaq + stockanalysis",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "VNQ": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "vanguard",
     "sec-nport",
@@ -5865,11 +5865,11 @@
     "sec-nport: HTTPError: HTTP Error 403: Forbidden"
    ],
    "source": "stockanalysis (top holdings only)",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "VOO": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "vanguard",
     "sec-nport",
@@ -5880,11 +5880,11 @@
     "sec-nport: HTTPError: HTTP Error 403: Forbidden"
    ],
    "source": "stockanalysis (top holdings only)",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "VXUS": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "vanguard",
     "sec-nport",
@@ -5895,30 +5895,30 @@
     "sec-nport: HTTPError: HTTP Error 403: Forbidden"
    ],
    "source": "stockanalysis (top holdings only)",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "XBI": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "ssga"
    ],
    "errors": [],
    "source": "ssga",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   },
   "XLP": {
    "ok": true,
-   "checkedAt": "2026-12-03T21:44:09+00:00",
+   "checkedAt": "2026-12-04T11:12:31+00:00",
    "attempts": [
     "ssga"
    ],
    "errors": [],
    "source": "ssga",
-   "dataAsOf": "2026-12-03"
+   "dataAsOf": "2026-12-04"
   }
  },
- "updated": "2026-12-03T21:44:09+00:00",
+ "updated": "2026-12-04T11:12:31+00:00",
  "holdingProfiles": {
   "MATX": {
    "sector": "consumer_discretionary",
@@ -6990,7 +6990,7 @@
   "LYFT": {
    "sector": "consumer_discretionary",
    "country": "United States",
-   "checked": "2026-11-03"
+   "checked": "2026-12-04"
   },
   "VRTPX": {
    "sector": null,
@@ -7007,7 +7007,7 @@
   "KOD": {
    "sector": "healthcare",
    "country": "United States",
-   "checked": "2026-11-03"
+   "checked": "2026-12-04"
   },
   "PARR": {
    "sector": "energy",
@@ -7017,7 +7017,7 @@
   "GEV": {
    "sector": "technology",
    "country": "United States",
-   "checked": "2026-11-03"
+   "checked": "2026-12-04"
   },
   "IBRX": {
    "sector": "healthcare",
