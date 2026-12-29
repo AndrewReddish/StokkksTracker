@@ -44,32 +44,32 @@
     {
      "symbol": "GATX",
      "name": "GATX Corporation",
-     "weight": 0.0108
-    },
-    {
-     "symbol": "MATX",
-     "name": "Matson, Inc.",
-     "weight": 0.0101
+     "weight": 0.0109
     },
     {
      "symbol": "LYFT",
      "name": "Lyft, Inc.",
-     "weight": 0.0095
+     "weight": 0.0102
+    },
+    {
+     "symbol": "MATX",
+     "name": "Matson, Inc.",
+     "weight": 0.01
     },
     {
      "symbol": "ANF",
      "name": "Abercrombie & Fitch Co.",
-     "weight": 0.0088
+     "weight": 0.009
     },
     {
      "symbol": "TPC",
      "name": "Tutor Perini Corporation",
-     "weight": 0.0088
+     "weight": 0.0087
     },
     {
-     "symbol": "UNFI",
-     "name": "United Natural Foods, Inc.",
-     "weight": 0.0073
+     "symbol": "INGR",
+     "name": "Ingredion Incorporated",
+     "weight": 0.0074
     },
     {
      "symbol": "RUSHA",
@@ -77,23 +77,28 @@
      "weight": 0.0073
     },
     {
-     "symbol": "INGR",
-     "name": "Ingredion Incorporated",
+     "symbol": "UNFI",
+     "name": "United Natural Foods, Inc.",
      "weight": 0.0071
-    },
-    {
-     "symbol": "CROX",
-     "name": "Crocs, Inc.",
-     "weight": 0.0069
     },
     {
      "symbol": "INSW",
      "name": "International Seaways, Inc.",
-     "weight": 0.0068
+     "weight": 0.007
     },
     {
      "symbol": "SKYW",
      "name": "SkyWest, Inc.",
+     "weight": 0.0068
+    },
+    {
+     "symbol": "CROX",
+     "name": "Crocs, Inc.",
+     "weight": 0.0067
+    },
+    {
+     "symbol": "LEA",
+     "name": "Lear Corporation",
      "weight": 0.0067
     },
     {
@@ -102,34 +107,24 @@
      "weight": 0.0066
     },
     {
-     "symbol": "LEA",
-     "name": "Lear Corporation",
-     "weight": 0.0065
-    },
-    {
      "symbol": "CBT",
      "name": "Cabot Corporation",
-     "weight": 0.0064
-    },
-    {
-     "symbol": "M",
-     "name": "Macy's, Inc.",
      "weight": 0.0063
     },
     {
      "symbol": "SIGI",
      "name": "Selective Insurance Group, Inc.",
-     "weight": 0.0063
+     "weight": 0.0062
     },
     {
-     "symbol": "TDS",
-     "name": "Telephone and Data Systems, Inc.",
+     "symbol": "M",
+     "name": "Macy's, Inc.",
      "weight": 0.0062
     },
     {
      "symbol": "CNX",
      "name": "CNX Resources Corporation",
-     "weight": 0.0059
+     "weight": 0.0061
     },
     {
      "symbol": "EXP",
@@ -137,61 +132,64 @@
      "weight": 0.0059
     },
     {
-     "symbol": "SIG",
-     "name": "Signet Jewelers Limited",
-     "weight": 0.0058
-    },
-    {
-     "symbol": "ESNT",
-     "name": "Essent Group Ltd.",
-     "weight": 0.0058
-    },
-    {
-     "symbol": "PVH",
-     "name": "PVH Corp.",
-     "weight": 0.0058
+     "symbol": "TDS",
+     "name": "Telephone and Data Systems, Inc.",
+     "weight": 0.0059
     },
     {
      "symbol": "TREX",
      "name": "Trex Company, Inc.",
+     "weight": 0.0059
+    },
+    {
+     "symbol": "ESNT",
+     "name": "Essent Group Ltd.",
+     "weight": 0.0059
+    },
+    {
+     "symbol": "PVH",
+     "name": "PVH Corp.",
      "weight": 0.0057
     },
     {
-     "symbol": "DXC",
-     "name": "DXC Technology Company",
+     "symbol": "MGY",
+     "name": "Magnolia Oil & Gas Corporation",
+     "weight": 0.0057
+    },
+    {
+     "symbol": "SIG",
+     "name": "Signet Jewelers Limited",
      "weight": 0.0056
     },
     {
-     "symbol": "AROC",
-     "name": "Archrock, Inc.",
-     "weight": 0.0055
+     "symbol": "MUR",
+     "name": "Murphy Oil Corporation",
+     "weight": 0.0056
     }
    ],
    "holdingsCount": 25,
-   "holdingsWeight": 0.1744,
-   "storedWeight": 0.1744,
+   "holdingsWeight": 0.1754,
+   "storedWeight": 0.1754,
    "sectors": {
-    "consumer_discretionary": 0.0943,
-    "consumer_staples": 0.0071,
-    "energy": 0.0066,
-    "industrials": 0.0181,
-    "financials": 0.0063,
-    "communication": 0.0062,
-    "technology": 0.0056
+    "consumer_discretionary": 0.0158,
+    "consumer_staples": 0.0074,
+    "financials": 0.0062,
+    "industrials": 0.0116,
+    "communication": 0.0059
    },
-   "sectorCoverage": 0.1442,
+   "sectorCoverage": 0.0469,
    "regions": {
-    "us": 0.1628,
-    "developed": 0.0116
+    "us": 0.0604,
+    "developed": 0.0115
    },
-   "regionCoverage": 0.1744,
+   "regionCoverage": 0.0719,
    "sectorSource": "holdings' Nasdaq / stockanalysis profiles",
    "regionSource": "holdings' SEC addresses / listing exchanges",
    "assetClassName": "Equity",
    "assetClass": "equity",
    "expenseRatio": 0.25,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-26"
+   "asOf": "2026-12-29"
   },
   "BND": {
    "kind": "etf",
@@ -337,7 +335,7 @@
    "assetClass": "bond",
    "expenseRatio": 0.03,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-26"
+   "asOf": "2026-12-29"
   },
   "DUOL": {
    "kind": "stock",
@@ -402,11 +400,6 @@
      "weight": 0.0034
     },
     {
-     "symbol": "KRYS",
-     "name": "Krystal Biotech, Inc.",
-     "weight": 0.0033
-    },
-    {
      "symbol": "PTGX",
      "name": "Protagonist Therapeutics, Inc.",
      "weight": 0.0033
@@ -414,7 +407,12 @@
     {
      "symbol": "EAT",
      "name": "Brinker International, Inc.",
-     "weight": 0.0032
+     "weight": 0.0033
+    },
+    {
+     "symbol": "KRYS",
+     "name": "Krystal Biotech, Inc.",
+     "weight": 0.0033
     },
     {
      "symbol": "RIG",
@@ -425,11 +423,6 @@
      "symbol": "RHP",
      "name": "Ryman Hospitality Properties, Inc.",
      "weight": 0.0031
-    },
-    {
-     "symbol": "PRAX",
-     "name": "Praxis Precision Medicines, Inc.",
-     "weight": 0.003
     },
     {
      "symbol": "TXG",
@@ -452,6 +445,11 @@
      "weight": 0.003
     },
     {
+     "symbol": "PRAX",
+     "name": "Praxis Precision Medicines, Inc.",
+     "weight": 0.003
+    },
+    {
      "symbol": "QLYS",
      "name": "Qualys, Inc.",
      "weight": 0.003
@@ -459,16 +457,16 @@
     {
      "symbol": "ANF",
      "name": "Abercrombie & Fitch Co.",
-     "weight": 0.0029
-    },
-    {
-     "symbol": "HNGE",
-     "name": "Hinge Health, Inc.",
      "weight": 0.0028
     },
     {
      "symbol": "COMP",
      "name": "Compass, Inc.",
+     "weight": 0.0028
+    },
+    {
+     "symbol": "HNGE",
+     "name": "Hinge Health, Inc.",
      "weight": 0.0027
     },
     {
@@ -482,13 +480,13 @@
      "weight": 0.0027
     },
     {
-     "symbol": "ORKA",
-     "name": "Oruka Therapeutics, Inc.",
+     "symbol": "FSS",
+     "name": "Federal Signal Corporation",
      "weight": 0.0027
     },
     {
-     "symbol": "FSS",
-     "name": "Federal Signal Corporation",
+     "symbol": "ORKA",
+     "name": "Oruka Therapeutics, Inc.",
      "weight": 0.0026
     },
     {
@@ -509,34 +507,31 @@
     {
      "symbol": "FCFS",
      "name": "FirstCash Holdings, Inc.",
-     "weight": 0.0025
+     "weight": 0.0026
     }
    ],
    "holdingsCount": 25,
-   "holdingsWeight": 0.0743,
-   "storedWeight": 0.0743,
+   "holdingsWeight": 0.0744,
+   "storedWeight": 0.0744,
    "sectors": {
-    "healthcare": 0.0227,
-    "real_estate": 0.0065,
-    "consumer_discretionary": 0.0116,
-    "energy": 0.0058,
-    "industrials": 0.0056,
-    "technology": 0.0085,
-    "financials": 0.0026
+    "energy": 0.0032,
+    "industrials": 0.0057,
+    "consumer_discretionary": 0.0056,
+    "technology": 0.0084
    },
-   "sectorCoverage": 0.0633,
+   "sectorCoverage": 0.0229,
    "regions": {
-    "developed": 0.0072,
-    "us": 0.0641
+    "developed": 0.0032,
+    "us": 0.0362
    },
-   "regionCoverage": 0.0713,
+   "regionCoverage": 0.0394,
    "sectorSource": "holdings' Nasdaq / stockanalysis profiles",
    "regionSource": "holdings' SEC addresses / listing exchanges",
    "assetClassName": "Equity",
    "assetClass": "equity",
    "expenseRatio": 0.19,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-26"
+   "asOf": "2026-12-29"
   },
   "JNJ": {
    "kind": "stock",
@@ -5607,7 +5602,7 @@
  "status": {
   "AMZN": {
    "ok": false,
-   "checkedAt": "2026-12-26T02:34:13+00:00",
+   "checkedAt": "2026-12-29T04:22:39+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5619,7 +5614,7 @@
   },
   "ASML": {
    "ok": false,
-   "checkedAt": "2026-12-26T02:34:13+00:00",
+   "checkedAt": "2026-12-29T04:22:39+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5631,7 +5626,7 @@
   },
   "AVUV": {
    "ok": true,
-   "checkedAt": "2026-12-26T02:34:13+00:00",
+   "checkedAt": "2026-12-29T04:22:39+00:00",
    "attempts": [
     "sec-nport",
     "stockanalysis"
@@ -5640,11 +5635,11 @@
     "sec-nport: HTTPError: HTTP Error 403: Forbidden"
    ],
    "source": "stockanalysis (top holdings only)",
-   "dataAsOf": "2026-12-26"
+   "dataAsOf": "2026-12-29"
   },
   "BND": {
    "ok": true,
-   "checkedAt": "2026-12-26T02:34:13+00:00",
+   "checkedAt": "2026-12-29T04:22:39+00:00",
    "attempts": [
     "vanguard",
     "sec-nport",
@@ -5655,11 +5650,11 @@
     "sec-nport: HTTPError: HTTP Error 403: Forbidden"
    ],
    "source": "stockanalysis (top holdings only)",
-   "dataAsOf": "2026-12-26"
+   "dataAsOf": "2026-12-29"
   },
   "DUOL": {
    "ok": false,
-   "checkedAt": "2026-12-26T02:34:13+00:00",
+   "checkedAt": "2026-12-29T04:22:39+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5671,7 +5666,7 @@
   },
   "FICO": {
    "ok": false,
-   "checkedAt": "2026-12-26T02:34:13+00:00",
+   "checkedAt": "2026-12-29T04:22:39+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5683,7 +5678,7 @@
   },
   "GOOG": {
    "ok": false,
-   "checkedAt": "2026-12-26T02:34:13+00:00",
+   "checkedAt": "2026-12-29T04:22:39+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5695,7 +5690,7 @@
   },
   "IWM": {
    "ok": true,
-   "checkedAt": "2026-12-26T02:34:13+00:00",
+   "checkedAt": "2026-12-29T04:22:39+00:00",
    "attempts": [
     "ishares",
     "sec-nport",
@@ -5706,11 +5701,11 @@
     "sec-nport: HTTPError: HTTP Error 403: Forbidden"
    ],
    "source": "stockanalysis (top holdings only)",
-   "dataAsOf": "2026-12-26"
+   "dataAsOf": "2026-12-29"
   },
   "JNJ": {
    "ok": false,
-   "checkedAt": "2026-12-26T02:34:13+00:00",
+   "checkedAt": "2026-12-29T04:22:39+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5722,7 +5717,7 @@
   },
   "MMM": {
    "ok": false,
-   "checkedAt": "2026-12-26T02:34:13+00:00",
+   "checkedAt": "2026-12-29T04:22:39+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5940,17 +5935,19 @@
    "dataAsOf": "2026-12-17"
   }
  },
- "updated": "2026-12-26T02:34:13+00:00",
+ "updated": "2026-12-29T04:22:39+00:00",
  "holdingProfiles": {
   "MATX": {
-   "sector": "consumer_discretionary",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "GATX": {
-   "sector": "consumer_discretionary",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "LNTH": {
    "sector": "healthcare",
@@ -5958,9 +5955,11 @@
    "checked": "2026-10-27"
   },
   "SM": {
-   "sector": "energy",
+   "sector": null,
    "country": "United States",
-   "checked": "2026-11-27"
+   "error": "The read operation timed out",
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-29"
   },
   "VSAT": {
    "sector": "consumer_discretionary",
@@ -5968,39 +5967,47 @@
    "checked": "2026-11-27"
   },
   "ANF": {
-   "sector": "consumer_discretionary",
+   "sector": null,
    "country": "United States",
-   "checked": "2026-11-27"
+   "error": "The read operation timed out",
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-29"
   },
   "SKYW": {
-   "sector": "consumer_discretionary",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "M": {
-   "sector": "consumer_discretionary",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "RUSHA": {
-   "sector": "consumer_discretionary",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "CBT": {
-   "sector": "industrials",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "LEA": {
-   "sector": "consumer_discretionary",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "INSW": {
-   "sector": "consumer_discretionary",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "CAKE": {
    "sector": "consumer_discretionary",
@@ -6008,19 +6015,22 @@
    "checked": "2026-11-27"
   },
   "MUR": {
-   "sector": "energy",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "CROX": {
-   "sector": "consumer_discretionary",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "TPC": {
-   "sector": "consumer_discretionary",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "IRDM": {
    "sector": null,
@@ -6041,9 +6051,10 @@
    "countryChecked": "2026-09-26"
   },
   "MGY": {
-   "sector": "energy",
-   "country": "United States",
-   "checked": "2026-10-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "TDS": {
    "sector": "communication",
@@ -6113,19 +6124,22 @@
    "checked": "2026-11-27"
   },
   "KRYS": {
-   "sector": "healthcare",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "EAT": {
-   "sector": "consumer_discretionary",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "CTRE": {
-   "sector": "real_estate",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "GKOS": {
    "sector": "healthcare",
@@ -6138,9 +6152,10 @@
    "checked": "2026-11-27"
   },
   "ONB": {
-   "sector": "financials",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "FCFS": {
    "sector": "consumer_discretionary",
@@ -6153,9 +6168,10 @@
    "checked": "2026-10-27"
   },
   "PTGX": {
-   "sector": "healthcare",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "RIOT": {
    "sector": "financials",
@@ -6164,14 +6180,16 @@
    "countryChecked": "2026-09-26"
   },
   "TGTX": {
-   "sector": "healthcare",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "RHP": {
-   "sector": "real_estate",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "JXN": {
    "sector": "financials",
@@ -6710,9 +6728,10 @@
    "checked": "2026-11-27"
   },
   "SYRE": {
-   "sector": "healthcare",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "EXEL": {
    "sector": "healthcare",
@@ -6755,9 +6774,10 @@
    "checked": "2026-11-27"
   },
   "ORKA": {
-   "sector": "healthcare",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "UTHR": {
    "sector": "healthcare",
@@ -6775,9 +6795,10 @@
    "checked": "2026-11-27"
   },
   "ALKS": {
-   "sector": "healthcare",
-   "country": "Ireland",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "NBIX": {
    "sector": "healthcare",
@@ -6830,9 +6851,10 @@
    "checked": "2026-11-27"
   },
   "PRAX": {
-   "sector": "healthcare",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-29"
   },
   "ARWR": {
    "sector": "healthcare",
@@ -9735,9 +9757,10 @@
   },
   "ZETA": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-26"
+   "checked": "2026-12-26",
+   "countryChecked": "2026-12-29"
   },
   "TREX": {
    "sector": null,
