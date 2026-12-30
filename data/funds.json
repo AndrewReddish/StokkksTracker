@@ -179,17 +179,17 @@
    },
    "sectorCoverage": 0.0469,
    "regions": {
-    "us": 0.0604,
+    "us": 0.1639,
     "developed": 0.0115
    },
-   "regionCoverage": 0.0719,
+   "regionCoverage": 0.1754,
    "sectorSource": "holdings' Nasdaq / stockanalysis profiles",
    "regionSource": "holdings' SEC addresses / listing exchanges",
    "assetClassName": "Equity",
    "assetClass": "equity",
    "expenseRatio": 0.25,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-29"
+   "asOf": "2026-12-30"
   },
   "BND": {
    "kind": "etf",
@@ -335,7 +335,7 @@
    "assetClass": "bond",
    "expenseRatio": 0.03,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-29"
+   "asOf": "2026-12-30"
   },
   "DUOL": {
    "kind": "stock",
@@ -390,13 +390,13 @@
      "weight": 0.004
     },
     {
-     "symbol": "TGTX",
-     "name": "TG Therapeutics, Inc.",
+     "symbol": "CTRE",
+     "name": "CareTrust REIT, Inc.",
      "weight": 0.0034
     },
     {
-     "symbol": "CTRE",
-     "name": "CareTrust REIT, Inc.",
+     "symbol": "TGTX",
+     "name": "TG Therapeutics, Inc.",
      "weight": 0.0034
     },
     {
@@ -405,14 +405,14 @@
      "weight": 0.0033
     },
     {
-     "symbol": "EAT",
-     "name": "Brinker International, Inc.",
-     "weight": 0.0033
-    },
-    {
      "symbol": "KRYS",
      "name": "Krystal Biotech, Inc.",
-     "weight": 0.0033
+     "weight": 0.0032
+    },
+    {
+     "symbol": "EAT",
+     "name": "Brinker International, Inc.",
+     "weight": 0.0032
     },
     {
      "symbol": "RIG",
@@ -425,9 +425,9 @@
      "weight": 0.0031
     },
     {
-     "symbol": "TXG",
-     "name": "10x Genomics, Inc.",
-     "weight": 0.003
+     "symbol": "QLYS",
+     "name": "Qualys, Inc.",
+     "weight": 0.0031
     },
     {
      "symbol": "HQY",
@@ -435,13 +435,8 @@
      "weight": 0.003
     },
     {
-     "symbol": "SYRE",
-     "name": "Spyre Therapeutics, Inc.",
-     "weight": 0.003
-    },
-    {
-     "symbol": "ZETA",
-     "name": "Zeta Global Holdings Corp.",
+     "symbol": "TXG",
+     "name": "10x Genomics, Inc.",
      "weight": 0.003
     },
     {
@@ -450,13 +445,23 @@
      "weight": 0.003
     },
     {
-     "symbol": "QLYS",
-     "name": "Qualys, Inc.",
+     "symbol": "ZETA",
+     "name": "Zeta Global Holdings Corp.",
      "weight": 0.003
+    },
+    {
+     "symbol": "SYRE",
+     "name": "Spyre Therapeutics, Inc.",
+     "weight": 0.0029
     },
     {
      "symbol": "ANF",
      "name": "Abercrombie & Fitch Co.",
+     "weight": 0.0029
+    },
+    {
+     "symbol": "CVLT",
+     "name": "Commvault Systems, Inc.",
      "weight": 0.0028
     },
     {
@@ -470,11 +475,6 @@
      "weight": 0.0027
     },
     {
-     "symbol": "CVLT",
-     "name": "Commvault Systems, Inc.",
-     "weight": 0.0027
-    },
-    {
      "symbol": "SLAB",
      "name": "Silicon Laboratories Inc.",
      "weight": 0.0027
@@ -482,16 +482,16 @@
     {
      "symbol": "FSS",
      "name": "Federal Signal Corporation",
-     "weight": 0.0027
-    },
-    {
-     "symbol": "ORKA",
-     "name": "Oruka Therapeutics, Inc.",
      "weight": 0.0026
     },
     {
      "symbol": "RYTM",
      "name": "Rhythm Pharmaceuticals, Inc.",
+     "weight": 0.0026
+    },
+    {
+     "symbol": "ORKA",
+     "name": "Oruka Therapeutics, Inc.",
      "weight": 0.0026
     },
     {
@@ -505,33 +505,33 @@
      "weight": 0.0026
     },
     {
-     "symbol": "FCFS",
-     "name": "FirstCash Holdings, Inc.",
+     "symbol": "JXN",
+     "name": "Jackson Financial Inc.",
      "weight": 0.0026
     }
    ],
    "holdingsCount": 25,
-   "holdingsWeight": 0.0744,
-   "storedWeight": 0.0744,
+   "holdingsWeight": 0.0743,
+   "storedWeight": 0.0743,
    "sectors": {
     "energy": 0.0032,
-    "industrials": 0.0057,
-    "consumer_discretionary": 0.0056,
-    "technology": 0.0084
+    "technology": 0.0086,
+    "consumer_discretionary": 0.003,
+    "industrials": 0.0056
    },
-   "sectorCoverage": 0.0229,
+   "sectorCoverage": 0.0204,
    "regions": {
-    "developed": 0.0032,
-    "us": 0.0362
+    "developed": 0.0072,
+    "us": 0.0645
    },
-   "regionCoverage": 0.0394,
+   "regionCoverage": 0.0717,
    "sectorSource": "holdings' Nasdaq / stockanalysis profiles",
    "regionSource": "holdings' SEC addresses / listing exchanges",
    "assetClassName": "Equity",
    "assetClass": "equity",
    "expenseRatio": 0.19,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-29"
+   "asOf": "2026-12-30"
   },
   "JNJ": {
    "kind": "stock",
@@ -5602,7 +5602,7 @@
  "status": {
   "AMZN": {
    "ok": false,
-   "checkedAt": "2026-12-29T04:22:39+00:00",
+   "checkedAt": "2026-12-30T02:56:35+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5614,7 +5614,7 @@
   },
   "ASML": {
    "ok": false,
-   "checkedAt": "2026-12-29T04:22:39+00:00",
+   "checkedAt": "2026-12-30T02:56:35+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5626,7 +5626,7 @@
   },
   "AVUV": {
    "ok": true,
-   "checkedAt": "2026-12-29T04:22:39+00:00",
+   "checkedAt": "2026-12-30T02:56:35+00:00",
    "attempts": [
     "sec-nport",
     "stockanalysis"
@@ -5635,11 +5635,11 @@
     "sec-nport: HTTPError: HTTP Error 403: Forbidden"
    ],
    "source": "stockanalysis (top holdings only)",
-   "dataAsOf": "2026-12-29"
+   "dataAsOf": "2026-12-30"
   },
   "BND": {
    "ok": true,
-   "checkedAt": "2026-12-29T04:22:39+00:00",
+   "checkedAt": "2026-12-30T02:56:35+00:00",
    "attempts": [
     "vanguard",
     "sec-nport",
@@ -5650,11 +5650,11 @@
     "sec-nport: HTTPError: HTTP Error 403: Forbidden"
    ],
    "source": "stockanalysis (top holdings only)",
-   "dataAsOf": "2026-12-29"
+   "dataAsOf": "2026-12-30"
   },
   "DUOL": {
    "ok": false,
-   "checkedAt": "2026-12-29T04:22:39+00:00",
+   "checkedAt": "2026-12-30T02:56:35+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5666,7 +5666,7 @@
   },
   "FICO": {
    "ok": false,
-   "checkedAt": "2026-12-29T04:22:39+00:00",
+   "checkedAt": "2026-12-30T02:56:35+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5678,7 +5678,7 @@
   },
   "GOOG": {
    "ok": false,
-   "checkedAt": "2026-12-29T04:22:39+00:00",
+   "checkedAt": "2026-12-30T02:56:35+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5690,7 +5690,7 @@
   },
   "IWM": {
    "ok": true,
-   "checkedAt": "2026-12-29T04:22:39+00:00",
+   "checkedAt": "2026-12-30T02:56:35+00:00",
    "attempts": [
     "ishares",
     "sec-nport",
@@ -5701,11 +5701,11 @@
     "sec-nport: HTTPError: HTTP Error 403: Forbidden"
    ],
    "source": "stockanalysis (top holdings only)",
-   "dataAsOf": "2026-12-29"
+   "dataAsOf": "2026-12-30"
   },
   "JNJ": {
    "ok": false,
-   "checkedAt": "2026-12-29T04:22:39+00:00",
+   "checkedAt": "2026-12-30T02:56:35+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5717,7 +5717,7 @@
   },
   "MMM": {
    "ok": false,
-   "checkedAt": "2026-12-29T04:22:39+00:00",
+   "checkedAt": "2026-12-30T02:56:35+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5729,7 +5729,7 @@
   },
   "MSFT": {
    "ok": false,
-   "checkedAt": "2026-12-26T02:34:13+00:00",
+   "checkedAt": "2026-12-30T02:56:35+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5741,7 +5741,7 @@
   },
   "MU": {
    "ok": false,
-   "checkedAt": "2026-12-26T02:34:13+00:00",
+   "checkedAt": "2026-12-30T02:56:35+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5753,7 +5753,7 @@
   },
   "NDAQ": {
    "ok": false,
-   "checkedAt": "2026-12-26T02:34:13+00:00",
+   "checkedAt": "2026-12-30T02:56:35+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5765,7 +5765,7 @@
   },
   "NVDA": {
    "ok": false,
-   "checkedAt": "2026-12-26T02:34:13+00:00",
+   "checkedAt": "2026-12-30T02:56:35+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5777,7 +5777,7 @@
   },
   "NVO": {
    "ok": false,
-   "checkedAt": "2026-12-26T02:34:13+00:00",
+   "checkedAt": "2026-12-30T02:56:35+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5789,7 +5789,7 @@
   },
   "O": {
    "ok": false,
-   "checkedAt": "2026-12-26T02:34:13+00:00",
+   "checkedAt": "2026-12-30T02:56:35+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5935,19 +5935,21 @@
    "dataAsOf": "2026-12-17"
   }
  },
- "updated": "2026-12-29T04:22:39+00:00",
+ "updated": "2026-12-30T02:56:35+00:00",
  "holdingProfiles": {
   "MATX": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "GATX": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "LNTH": {
    "sector": "healthcare",
@@ -5975,39 +5977,45 @@
   },
   "SKYW": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "M": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "RUSHA": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "CBT": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "LEA": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "INSW": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "CAKE": {
    "sector": "consumer_discretionary",
@@ -6016,21 +6024,24 @@
   },
   "MUR": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "CROX": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "TPC": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "IRDM": {
    "sector": null,
@@ -6052,9 +6063,10 @@
   },
   "MGY": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "TDS": {
    "sector": "communication",
@@ -6125,21 +6137,24 @@
   },
   "KRYS": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "EAT": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "CTRE": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "GKOS": {
    "sector": "healthcare",
@@ -6153,9 +6168,10 @@
   },
   "ONB": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "FCFS": {
    "sector": "consumer_discretionary",
@@ -6169,9 +6185,10 @@
   },
   "PTGX": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "RIOT": {
    "sector": "financials",
@@ -6181,20 +6198,23 @@
   },
   "TGTX": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "RHP": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "JXN": {
-   "sector": "financials",
-   "country": "United States",
-   "checked": "2026-11-27"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2026-12-30"
   },
   "XTSLA": {
    "sector": null,
@@ -6729,9 +6749,10 @@
   },
   "SYRE": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "EXEL": {
    "sector": "healthcare",
@@ -6775,9 +6796,10 @@
   },
   "ORKA": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "UTHR": {
    "sector": "healthcare",
@@ -6796,9 +6818,10 @@
   },
   "ALKS": {
    "sector": null,
-   "country": null,
+   "country": "Ireland",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "NBIX": {
    "sector": "healthcare",
@@ -6852,9 +6875,10 @@
   },
   "PRAX": {
    "sector": null,
-   "country": null,
+   "country": "United States",
    "error": "The read operation timed out",
-   "checked": "2026-12-29"
+   "checked": "2026-12-29",
+   "countryChecked": "2026-12-30"
   },
   "ARWR": {
    "sector": "healthcare",
