@@ -47,24 +47,29 @@
      "weight": 0.0109
     },
     {
+     "symbol": "MATX",
+     "name": "Matson, Inc.",
+     "weight": 0.0101
+    },
+    {
      "symbol": "LYFT",
      "name": "Lyft, Inc.",
      "weight": 0.01
     },
     {
-     "symbol": "MATX",
-     "name": "Matson, Inc.",
-     "weight": 0.01
-    },
-    {
      "symbol": "ANF",
      "name": "Abercrombie & Fitch Co.",
-     "weight": 0.0093
+     "weight": 0.0091
     },
     {
      "symbol": "TPC",
      "name": "Tutor Perini Corporation",
      "weight": 0.0089
+    },
+    {
+     "symbol": "INSW",
+     "name": "International Seaways, Inc.",
+     "weight": 0.0076
     },
     {
      "symbol": "INGR",
@@ -77,19 +82,9 @@
      "weight": 0.0073
     },
     {
-     "symbol": "INSW",
-     "name": "International Seaways, Inc.",
-     "weight": 0.0071
-    },
-    {
      "symbol": "UNFI",
      "name": "United Natural Foods, Inc.",
      "weight": 0.007
-    },
-    {
-     "symbol": "SKYW",
-     "name": "SkyWest, Inc.",
-     "weight": 0.0067
     },
     {
      "symbol": "CROX",
@@ -97,13 +92,18 @@
      "weight": 0.0067
     },
     {
-     "symbol": "LEA",
-     "name": "Lear Corporation",
+     "symbol": "SM",
+     "name": "SM Energy Company",
      "weight": 0.0066
     },
     {
-     "symbol": "SM",
-     "name": "SM Energy Company",
+     "symbol": "SKYW",
+     "name": "SkyWest, Inc.",
+     "weight": 0.0066
+    },
+    {
+     "symbol": "LEA",
+     "name": "Lear Corporation",
      "weight": 0.0066
     },
     {
@@ -122,9 +122,14 @@
      "weight": 0.0061
     },
     {
+     "symbol": "CNX",
+     "name": "CNX Resources Corporation",
+     "weight": 0.006
+    },
+    {
      "symbol": "EXP",
      "name": "Eagle Materials Inc.",
-     "weight": 0.006
+     "weight": 0.0059
     },
     {
      "symbol": "TREX",
@@ -132,18 +137,13 @@
      "weight": 0.0059
     },
     {
-     "symbol": "ESNT",
-     "name": "Essent Group Ltd.",
+     "symbol": "TDS",
+     "name": "Telephone and Data Systems, Inc.",
      "weight": 0.0059
     },
     {
-     "symbol": "CNX",
-     "name": "CNX Resources Corporation",
-     "weight": 0.0058
-    },
-    {
-     "symbol": "TDS",
-     "name": "Telephone and Data Systems, Inc.",
+     "symbol": "ESNT",
+     "name": "Essent Group Ltd.",
      "weight": 0.0058
     },
     {
@@ -152,44 +152,45 @@
      "weight": 0.0058
     },
     {
+     "symbol": "MUR",
+     "name": "Murphy Oil Corporation",
+     "weight": 0.0058
+    },
+    {
      "symbol": "MGY",
      "name": "Magnolia Oil & Gas Corporation",
      "weight": 0.0057
     },
     {
-     "symbol": "SIG",
-     "name": "Signet Jewelers Limited",
-     "weight": 0.0057
-    },
-    {
-     "symbol": "MUR",
-     "name": "Murphy Oil Corporation",
+     "symbol": "DXC",
+     "name": "DXC Technology Company",
      "weight": 0.0056
     }
    ],
    "holdingsCount": 25,
-   "holdingsWeight": 0.1754,
-   "storedWeight": 0.1754,
+   "holdingsWeight": 0.1759,
+   "storedWeight": 0.1759,
    "sectors": {
-    "consumer_discretionary": 0.0157,
+    "consumer_discretionary": 0.01,
     "consumer_staples": 0.0074,
     "financials": 0.0063,
-    "industrials": 0.0118,
-    "communication": 0.0058
+    "industrials": 0.0117,
+    "communication": 0.0059,
+    "technology": 0.0056
    },
-   "sectorCoverage": 0.047,
+   "sectorCoverage": 0.0469,
    "regions": {
-    "us": 0.1638,
-    "developed": 0.0116
+    "us": 0.1701,
+    "developed": 0.0058
    },
-   "regionCoverage": 0.1754,
+   "regionCoverage": 0.1759,
    "sectorSource": "holdings' Nasdaq / stockanalysis profiles",
    "regionSource": "holdings' SEC addresses / listing exchanges",
    "assetClassName": "Equity",
    "assetClass": "equity",
    "expenseRatio": 0.25,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-31"
+   "asOf": "2027-01-01"
   },
   "BND": {
    "kind": "etf",
@@ -335,7 +336,7 @@
    "assetClass": "bond",
    "expenseRatio": 0.03,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-31"
+   "asOf": "2027-01-01"
   },
   "DUOL": {
    "kind": "stock",
@@ -397,12 +398,12 @@
     {
      "symbol": "CTRE",
      "name": "CareTrust REIT, Inc.",
-     "weight": 0.0033
+     "weight": 0.0034
     },
     {
      "symbol": "EAT",
      "name": "Brinker International, Inc.",
-     "weight": 0.0033
+     "weight": 0.0034
     },
     {
      "symbol": "PTGX",
@@ -410,14 +411,14 @@
      "weight": 0.0033
     },
     {
-     "symbol": "KRYS",
-     "name": "Krystal Biotech, Inc.",
+     "symbol": "QLYS",
+     "name": "Qualys, Inc.",
      "weight": 0.0033
     },
     {
-     "symbol": "RIG",
-     "name": "Transocean Ltd.",
-     "weight": 0.0032
+     "symbol": "KRYS",
+     "name": "Krystal Biotech, Inc.",
+     "weight": 0.0033
     },
     {
      "symbol": "RHP",
@@ -430,13 +431,18 @@
      "weight": 0.0031
     },
     {
-     "symbol": "QLYS",
-     "name": "Qualys, Inc.",
+     "symbol": "RIG",
+     "name": "Transocean Ltd.",
      "weight": 0.0031
     },
     {
      "symbol": "HQY",
      "name": "HealthEquity, Inc.",
+     "weight": 0.0031
+    },
+    {
+     "symbol": "PRAX",
+     "name": "Praxis Precision Medicines, Inc.",
      "weight": 0.003
     },
     {
@@ -445,23 +451,18 @@
      "weight": 0.003
     },
     {
+     "symbol": "CVLT",
+     "name": "Commvault Systems, Inc.",
+     "weight": 0.003
+    },
+    {
      "symbol": "SYRE",
      "name": "Spyre Therapeutics, Inc.",
      "weight": 0.0029
     },
     {
-     "symbol": "PRAX",
-     "name": "Praxis Precision Medicines, Inc.",
-     "weight": 0.0029
-    },
-    {
      "symbol": "ANF",
      "name": "Abercrombie & Fitch Co.",
-     "weight": 0.0029
-    },
-    {
-     "symbol": "CVLT",
-     "name": "Commvault Systems, Inc.",
      "weight": 0.0028
     },
     {
@@ -472,7 +473,7 @@
     {
      "symbol": "COMP",
      "name": "Compass, Inc.",
-     "weight": 0.0028
+     "weight": 0.0027
     },
     {
      "symbol": "SLAB",
@@ -482,12 +483,12 @@
     {
      "symbol": "RYTM",
      "name": "Rhythm Pharmaceuticals, Inc.",
-     "weight": 0.0026
+     "weight": 0.0027
     },
     {
      "symbol": "FSS",
      "name": "Federal Signal Corporation",
-     "weight": 0.0026
+     "weight": 0.0027
     },
     {
      "symbol": "SM",
@@ -500,38 +501,38 @@
      "weight": 0.0026
     },
     {
-     "symbol": "ORKA",
-     "name": "Oruka Therapeutics, Inc.",
+     "symbol": "JXN",
+     "name": "Jackson Financial Inc.",
      "weight": 0.0026
     },
     {
-     "symbol": "JXN",
-     "name": "Jackson Financial Inc.",
+     "symbol": "FCFS",
+     "name": "FirstCash Holdings, Inc.",
      "weight": 0.0026
     }
    ],
    "holdingsCount": 25,
-   "holdingsWeight": 0.0746,
-   "storedWeight": 0.0746,
+   "holdingsWeight": 0.0753,
+   "storedWeight": 0.0753,
    "sectors": {
-    "energy": 0.0032,
-    "industrials": 0.0057,
-    "technology": 0.0087,
-    "consumer_discretionary": 0.003
+    "technology": 0.0091,
+    "industrials": 0.0058,
+    "energy": 0.0031,
+    "consumer_discretionary": 0.0026
    },
    "sectorCoverage": 0.0206,
    "regions": {
-    "developed": 0.0072,
-    "us": 0.0674
+    "developed": 0.0071,
+    "us": 0.0651
    },
-   "regionCoverage": 0.0746,
+   "regionCoverage": 0.0722,
    "sectorSource": "holdings' Nasdaq / stockanalysis profiles",
    "regionSource": "holdings' SEC addresses / listing exchanges",
    "assetClassName": "Equity",
    "assetClass": "equity",
    "expenseRatio": 0.19,
    "profileSource": "stockanalysis",
-   "asOf": "2026-12-31"
+   "asOf": "2027-01-01"
   },
   "JNJ": {
    "kind": "stock",
@@ -5602,7 +5603,7 @@
  "status": {
   "AMZN": {
    "ok": false,
-   "checkedAt": "2026-12-31T02:58:15+00:00",
+   "checkedAt": "2027-01-01T03:05:05+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5614,7 +5615,7 @@
   },
   "ASML": {
    "ok": false,
-   "checkedAt": "2026-12-31T02:58:15+00:00",
+   "checkedAt": "2027-01-01T03:05:05+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5626,7 +5627,7 @@
   },
   "AVUV": {
    "ok": true,
-   "checkedAt": "2026-12-31T02:58:15+00:00",
+   "checkedAt": "2027-01-01T03:05:05+00:00",
    "attempts": [
     "sec-nport",
     "stockanalysis"
@@ -5635,11 +5636,11 @@
     "sec-nport: HTTPError: HTTP Error 403: Forbidden"
    ],
    "source": "stockanalysis (top holdings only)",
-   "dataAsOf": "2026-12-31"
+   "dataAsOf": "2027-01-01"
   },
   "BND": {
    "ok": true,
-   "checkedAt": "2026-12-31T02:58:15+00:00",
+   "checkedAt": "2027-01-01T03:05:05+00:00",
    "attempts": [
     "vanguard",
     "sec-nport",
@@ -5650,11 +5651,11 @@
     "sec-nport: HTTPError: HTTP Error 403: Forbidden"
    ],
    "source": "stockanalysis (top holdings only)",
-   "dataAsOf": "2026-12-31"
+   "dataAsOf": "2027-01-01"
   },
   "DUOL": {
    "ok": false,
-   "checkedAt": "2026-12-31T02:58:15+00:00",
+   "checkedAt": "2027-01-01T03:05:05+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5666,7 +5667,7 @@
   },
   "FICO": {
    "ok": false,
-   "checkedAt": "2026-12-31T02:58:15+00:00",
+   "checkedAt": "2027-01-01T03:05:05+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5678,7 +5679,7 @@
   },
   "GOOG": {
    "ok": false,
-   "checkedAt": "2026-12-31T02:58:15+00:00",
+   "checkedAt": "2027-01-01T03:05:05+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5690,7 +5691,7 @@
   },
   "IWM": {
    "ok": true,
-   "checkedAt": "2026-12-31T02:58:15+00:00",
+   "checkedAt": "2027-01-01T03:05:05+00:00",
    "attempts": [
     "ishares",
     "sec-nport",
@@ -5701,11 +5702,11 @@
     "sec-nport: HTTPError: HTTP Error 403: Forbidden"
    ],
    "source": "stockanalysis (top holdings only)",
-   "dataAsOf": "2026-12-31"
+   "dataAsOf": "2027-01-01"
   },
   "JNJ": {
    "ok": false,
-   "checkedAt": "2026-12-31T02:58:15+00:00",
+   "checkedAt": "2027-01-01T03:05:05+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5717,7 +5718,7 @@
   },
   "MMM": {
    "ok": false,
-   "checkedAt": "2026-12-31T02:58:15+00:00",
+   "checkedAt": "2027-01-01T03:05:05+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5729,7 +5730,7 @@
   },
   "MSFT": {
    "ok": false,
-   "checkedAt": "2026-12-31T02:58:15+00:00",
+   "checkedAt": "2027-01-01T03:05:05+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5741,7 +5742,7 @@
   },
   "MU": {
    "ok": false,
-   "checkedAt": "2026-12-31T02:58:15+00:00",
+   "checkedAt": "2027-01-01T03:05:05+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5753,7 +5754,7 @@
   },
   "NDAQ": {
    "ok": false,
-   "checkedAt": "2026-12-31T02:58:15+00:00",
+   "checkedAt": "2027-01-01T03:05:05+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5765,7 +5766,7 @@
   },
   "NVDA": {
    "ok": false,
-   "checkedAt": "2026-12-31T02:58:15+00:00",
+   "checkedAt": "2027-01-01T03:05:05+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5777,7 +5778,7 @@
   },
   "NVO": {
    "ok": false,
-   "checkedAt": "2026-12-31T02:58:15+00:00",
+   "checkedAt": "2027-01-01T03:05:05+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5789,7 +5790,7 @@
   },
   "O": {
    "ok": false,
-   "checkedAt": "2026-12-31T02:58:15+00:00",
+   "checkedAt": "2027-01-01T03:05:05+00:00",
    "attempts": [
     "nasdaq"
    ],
@@ -5935,7 +5936,7 @@
    "dataAsOf": "2026-12-17"
   }
  },
- "updated": "2026-12-31T02:58:15+00:00",
+ "updated": "2027-01-01T03:05:05+00:00",
  "holdingProfiles": {
   "MATX": {
    "sector": null,
@@ -7046,9 +7047,10 @@
    "checked": "2026-12-01"
   },
   "HQY": {
-   "sector": "consumer_discretionary",
-   "country": "United States",
-   "checked": "2026-12-01"
+   "sector": null,
+   "country": null,
+   "error": "The read operation timed out",
+   "checked": "2027-01-01"
   },
   "FTNT": {
    "sector": "technology",
